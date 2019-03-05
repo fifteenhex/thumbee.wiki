@@ -3,8 +3,8 @@
 * clocks - yup
 * interrupts - yup
 * gpio - yup
-* ethernet - yup
-* usb - wip
+* ethernet - yup - Cadence MACB controller
+* usb - wip - Seems to be MUSB
 * spi - wip
 * i2c - wip
 * sd host - wip
