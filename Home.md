@@ -23,3 +23,15 @@ wip
 The internal bootrom outputs some stuff at 38400 baud before the first IPL switches to 115200 baud. This is why you get some crap in the output before everything else.
 
 Pulling PM_SPI_CK high causes the internal bootrom to complain about initialising NAND. Probably a configuration strap. 
+
+Boot process seems to work like this (based on disassembly of boot rom):
+
+- Setup the UART
+- Try to load the IPL via I2C, probably for the mstar debug adapter
+- Check the strap pins and either load the IPL via spi or emmc
+- It's possible store a signature for IPL somewhere so it can be authenticated. If that's turned on the signature is validated.
+- IPL runs and should load the IPL CUST somehow.
+- IPL CUST is then responsible for loading uboot.
+
+It should be possible to replace IPL with uboot's SPL.
+
