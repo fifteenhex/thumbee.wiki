@@ -35,3 +35,6 @@ Boot process seems to work like this (based on disassembly of boot rom):
 
 It should be possible to replace IPL with uboot's SPL.
 
+#IPL messages
+
+- "Access DRAM fail" - DRAM voltages are probably too low.
