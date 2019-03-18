@@ -26,6 +26,8 @@ Pulling PM_SPI_CK high causes the internal bootrom to complain about initialisin
 
 Boot process seems to work like this (based on disassembly of boot rom):
 
+- Do some machine setup in arm
+- Jump into the main bootloader logic and switch to thumb in the process
 - Setup the UART
 - Try to load the IPL via I2C, probably for the mstar debug adapter
 - Check the strap pins and either load the IPL via spi or emmc
@@ -35,6 +37,6 @@ Boot process seems to work like this (based on disassembly of boot rom):
 
 It should be possible to replace IPL with uboot's SPL.
 
-#IPL messages
+# IPL messages
 
 - "Access DRAM fail" - DRAM voltages are probably too low.
