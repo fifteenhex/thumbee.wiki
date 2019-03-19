@@ -32,7 +32,11 @@ Boot process seems to work like this (based on disassembly of boot rom):
 - Try to load the IPL via I2C, probably for the mstar debug adapter
 - Check the strap pins and either load the IPL via spi or emmc
 - It's possible store a signature for IPL somewhere so it can be authenticated. If that's turned on the signature is validated.
-- IPL runs and should load the IPL CUST somehow.
+- IPL starts in ARM mode
+- IPL does some setup and then jumps into the main logic and switches to thumb
+- IPL sets up the memory interface and tries to work out how much memory is in the system by writing values and seeing if they stick
+- IPL does a memory test.
+- IPL loads IPL CUST into DRAM.
 - IPL CUST is then responsible for loading uboot.
 
 It should be possible to replace IPL with uboot's SPL.
@@ -40,3 +44,4 @@ It should be possible to replace IPL with uboot's SPL.
 # IPL messages
 
 - "Access DRAM fail" - DRAM voltages are probably too low.
+- BIST0-xxxx-Fail - DRAM test failed. Power supply no good?
