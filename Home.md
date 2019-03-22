@@ -9,6 +9,8 @@ wip
 * gpio - yup
 * ethernet - yup - Cadence MACB controller
 * memory mapped spi nor - yup, hacky r/o
+* rtc - yup
+* sar - sorta, gpio works, adc results never happen
 
 * usb - wip - Seems to be MUSB
 * spi - wip
