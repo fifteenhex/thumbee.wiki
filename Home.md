@@ -12,6 +12,7 @@ wip
 * rtc - yup
 * sar - sorta, gpio works, adc results never happen
 
+* pwm - wip
 * usb - wip - Seems to be MUSB
 * spi - wip
 * i2c - wip
