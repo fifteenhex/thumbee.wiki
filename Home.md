@@ -12,12 +12,12 @@ wip
 * rtc - yup
 * wdt - yup
 * timers - yup
-* sar - sorta, gpio works, adc results never happen
+* sar - yup with the caveat that there are some magic numbers
 * pwm - sorta - can't get it to actually move
-
-* usb - wip - Seems to be MUSB
 * spi - wip
 * i2c - wip
+* usb - wip - Seems to be MUSB
+
 * sd host - wip
 * crypto - maybe never
 * camera - maybe never
