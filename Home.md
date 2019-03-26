@@ -23,6 +23,10 @@ wip
 * camera - maybe never
 * video hw - maybe never
 
+# JTAG
+
+
+
 # Hardware findings
 
 The internal bootrom outputs some stuff at 38400 baud before the first IPL switches to 115200 baud. This is why you get some crap in the output before everything else.
