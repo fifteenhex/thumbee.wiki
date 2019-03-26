@@ -10,9 +10,11 @@ wip
 * ethernet - yup - Cadence MACB controller
 * memory mapped spi nor - yup, hacky r/o
 * rtc - yup
+* wdt - yup
+* timers - yup
 * sar - sorta, gpio works, adc results never happen
+* pwm - sorta - can't get it to actually move
 
-* pwm - wip
 * usb - wip - Seems to be MUSB
 * spi - wip
 * i2c - wip
