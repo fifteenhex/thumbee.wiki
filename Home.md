@@ -50,6 +50,10 @@ Boot process seems to work like this (based on disassembly of boot rom):
 
 It should be possible to replace IPL with uboot's SPL.
 
+# Boot rom messages
+
+E:CD - This is normal. Maybe about not detecting an SD card?
+
 # IPL messages
 
 - "Access DRAM fail" - DRAM voltages are probably too low.
